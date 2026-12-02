@@ -1,7 +1,7 @@
 {
   "lastChangelogVersion": "0.80.3",
-  "defaultProvider": "minimax",
-  "defaultModel": "MiniMax-M3",
+  "defaultProvider": "ollama",
+  "defaultModel": "gemma4:31b-mlx",
   "defaultThinkingLevel": "high",
   "theme": "dark",
   "enabledModels": [
