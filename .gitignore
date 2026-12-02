@@ -25,3 +25,22 @@ Thumbs.db
 # Build artifacts
 *.log
 npm-debug.log*
+
+# Skills sourced from pi-infra (symlinks into packages/skills/; content is
+# versioned in vonstegen/pi-infra, so the links themselves stay untracked)
+skills/ai-chat-tree-architect
+skills/codebase-audit-and-truth-correction
+skills/council-mode
+skills/cron-monitor
+skills/dogfood
+skills/fleet-ops
+skills/guardian-policy
+skills/hermes
+skills/hrr-ops
+skills/memory-query
+skills/obsidian-plugin-dev
+skills/obsidian-sandbox
+skills/refactor
+skills/session-continuity
+skills/tnn-ops
+skills/write-workflow
